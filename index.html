@@ -1,0 +1,510 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Personal portfolio of Clifford R. Juntilla, a BS Mechatronics student at Cebu Technological University.">
+    <title>CJ | Personal Portfolio</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- NAVIGATION -->
+<header class="header" id="header">
+    <nav class="navbar container">
+        <a href="#home" class="logo">CJ<span>.</span></a>
+
+        <button class="menu-toggle" id="menu-toggle" aria-label="Open navigation" aria-expanded="false">
+            <span></span><span></span><span></span>
+        </button>
+
+        <ul class="nav-links" id="nav-links">
+            <li><a href="#home" class="nav-link active">Home</a></li>
+            <li><a href="#about" class="nav-link">About</a></li>
+            <li><a href="#education" class="nav-link">Education</a></li>
+            <li><a href="#skills" class="nav-link">Skills</a></li>
+            <li><a href="#achievements" class="nav-link">Achievements</a></li>
+            <li><a href="#projects" class="nav-link">Projects</a></li>
+            <li><a href="#gallery" class="nav-link">Gallery</a></li>
+            <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+
+        <button class="theme-toggle" id="theme-toggle" aria-label="Toggle dark mode">
+            <span id="theme-icon">☾</span>
+        </button>
+    </nav>
+</header>
+
+<main>
+
+    <!-- HOME -->
+    <section class="hero section" id="home">
+        <div class="container hero-content">
+
+            <div class="hero-text reveal">
+                <span class="eyebrow">WELCOME TO MY PERSONAL PORTFOLIO</span>
+
+                <p class="hello">Hello, I'm</p>
+                <h1>Clifford R.<br><span>Juntilla.</span></h1>
+
+                <h2 class="typing-line">
+                    I'm a <span id="typing-text"></span><span class="cursor">|</span>
+                </h2>
+
+                <p class="hero-description">
+                    A Mechatronics student who loves combining creativity
+                    and technology through art, music, dance, and innovation.
+                </p>
+
+                <div class="hero-buttons">
+                    <a href="#about" class="btn btn-primary">Explore My World ↗</a>
+                    <a href="#contact" class="btn btn-outline">Get in Touch</a>
+                </div>
+
+                <div class="hero-motto">
+                    "Everything is possible when you believe it will."
+                </div>
+            </div>
+
+            <div class="hero-image reveal">
+                <div class="image-decoration"></div>
+                <img src="profile.jpg"
+                     alt="Portrait of Clifford Juntilla"
+                     class="profile-img"
+                     onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+
+                <div class="image-placeholder">
+                    <span>YOUR<br>PHOTO HERE</span>
+                </div>
+
+                <div class="floating-card">
+                    <span>✦</span>
+                    <div>
+                        <strong>Creative Mind</strong>
+                        <small>Always learning, always growing</small>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="scroll-indicator">SCROLL TO EXPLORE ↓</div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="section about-section" id="about">
+        <div class="container">
+            <div class="section-heading reveal">
+                <span class="eyebrow">GET TO KNOW ME</span>
+                <h2>A Little About <span>Myself.</span></h2>
+                <p>More than a student — a creative mind with different passions.</p>
+            </div>
+
+            <div class="about-grid">
+                <div class="about-main reveal">
+                    <h3>Hello! I'm CJ.</h3>
+                    <p>
+                        I'm Clifford R. Juntilla, a Bachelor of Science in Mechatronics
+                        student from Compostela, currently studying at Cebu Technological
+                        University.
+                    </p>
+                    <p>
+                        I love combining creativity and technology. From singing and
+                        dancing to drawing and building things, I enjoy exploring
+                        different ways to express myself and learn something new.
+                    </p>
+                    <p>
+                        I am hardworking, responsible, and easy to work with. I believe
+                        that every challenge is an opportunity to improve and become
+                        better.
+                    </p>
+                    <p>
+                        My dream is to become a Mechatronics Engineer and someday
+                        establish my own vegetarian restaurant — a place where healthy
+                        food, creativity, and good vibes meet.
+                    </p>
+                </div>
+
+                <div class="about-side reveal">
+                    <div class="info-card">
+                        <span class="info-icon">📍</span>
+                        <div><small>LOCATION</small><strong>Compostela, Cebu</strong></div>
+                    </div>
+                    <div class="info-card">
+                        <span class="info-icon">🎓</span>
+                        <div><small>COURSE</small><strong>BS Mechatronics</strong></div>
+                    </div>
+                    <div class="info-card">
+                        <span class="info-icon">🏫</span>
+                        <div><small>SCHOOL</small><strong>CTU</strong></div>
+                    </div>
+                    <div class="info-card">
+                        <span class="info-icon">🎨</span>
+                        <div><small>INTERESTS</small><strong>Art, Music & Dance</strong></div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="hobby-grid reveal">
+                <div class="hobby-card"><span>🎤</span><h3>Singing</h3><p>Expressing emotions through music.</p></div>
+                <div class="hobby-card"><span>💃</span><h3>Dancing</h3><p>Sharing energy through performances.</p></div>
+                <div class="hobby-card"><span>✏️</span><h3>Drawing</h3><p>Turning imagination into art.</p></div>
+            </div>
+
+            <div class="quote-card reveal">
+                <span class="quote-mark">“</span>
+                <h3>Everything is possible when you believe it will.</h3>
+                <p>MY PERSONAL MOTTO</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- EDUCATION -->
+    <section class="section education-section" id="education">
+        <div class="container">
+            <div class="section-heading reveal">
+                <span class="eyebrow">MY ACADEMIC JOURNEY</span>
+                <h2>Education & <span>Learning.</span></h2>
+                <p>Every step is part of the journey toward my dreams.</p>
+            </div>
+
+            <div class="timeline">
+                <div class="timeline-item reveal">
+                    <span class="timeline-dot"></span>
+                    <div class="timeline-card">
+                        <span class="timeline-date">2017 – 2018</span>
+                        <h3>Elementary Education</h3>
+                        <h4>Compostela Central Elementary School</h4>
+                        <p>Completed elementary education and built my academic foundation.</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item reveal">
+                    <span class="timeline-dot"></span>
+                    <div class="timeline-card">
+                        <span class="timeline-date">2022 – 2023</span>
+                        <h3>Junior High School</h3>
+                        <h4>Compostela National High School</h4>
+                        <p>Developed new knowledge, skills, and experiences.</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item reveal">
+                    <span class="timeline-dot"></span>
+                    <div class="timeline-card">
+                        <span class="timeline-date">2024 – 2025</span>
+                        <h3>Senior High School</h3>
+                        <h4>Compostela National High School</h4>
+                        <p>Accountancy, Business and Management (ABM) Strand.</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item reveal">
+                    <span class="timeline-dot"></span>
+                    <div class="timeline-card current">
+                        <span class="timeline-date">2026 – 2027</span>
+                        <h3>College Education</h3>
+                        <h4>Cebu Technological University</h4>
+                        <p>Bachelor of Science in Mechatronics</p>
+                        <span class="current-tag">CURRENTLY STUDYING</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section class="section skills-section" id="skills">
+        <div class="container">
+            <div class="section-heading reveal">
+                <span class="eyebrow">WHAT I CAN DO</span>
+                <h2>My Skills & <span>Abilities.</span></h2>
+                <p>Skills that I continue to develop through learning and experience.</p>
+            </div>
+
+            <div class="skills-grid">
+                <div class="skill-card reveal">
+                    <span class="skill-icon">💬</span>
+                    <h3>Communication</h3>
+                    <p>Confident in speaking, presenting, and working with others.</p>
+                    <div class="skill-bar"><span style="--level:85%"></span></div>
+                </div>
+
+                <div class="skill-card reveal">
+                    <span class="skill-icon">🎨</span>
+                    <h3>Creativity</h3>
+                    <p>Drawing, designing, and developing new ideas.</p>
+                    <div class="skill-bar"><span style="--level:90%"></span></div>
+                </div>
+
+                <div class="skill-card reveal">
+                    <span class="skill-icon">🤝</span>
+                    <h3>Teamwork & Leadership</h3>
+                    <p>Working effectively in groups and leading when needed.</p>
+                    <div class="skill-bar"><span style="--level:85%"></span></div>
+                </div>
+
+                <div class="skill-card reveal">
+                    <span class="skill-icon">⚡</span>
+                    <h3>Multitasking</h3>
+                    <p>Balancing academics, organization work, and performances.</p>
+                    <div class="skill-bar"><span style="--level:85%"></span></div>
+                </div>
+
+                <div class="skill-card reveal">
+                    <span class="skill-icon">⚙️</span>
+                    <h3>Technical Skills</h3>
+                    <p>Basic Mechatronics, motor control, and computer literacy.</p>
+                    <div class="skill-bar"><span style="--level:70%"></span></div>
+                </div>
+
+                <div class="skill-card reveal">
+                    <span class="skill-icon">🧩</span>
+                    <h3>Problem-Solving</h3>
+                    <p>Staying calm and resourceful when facing challenges.</p>
+                    <div class="skill-bar"><span style="--level:85%"></span></div>
+                </div>
+            </div>
+            <p class="skills-note">Visual indicators are illustrative, not formal skill assessments.</p>
+        </div>
+    </section>
+
+    <!-- ACHIEVEMENTS -->
+    <section class="section achievements-section" id="achievements">
+        <div class="container">
+            <div class="section-heading reveal">
+                <span class="eyebrow">MILESTONES & RECOGNITION</span>
+                <h2>Achievements & <span>Certificates.</span></h2>
+                <p>Little milestones that represent effort, dedication, and growth.</p>
+            </div>
+
+            <div class="achievement-grid">
+                <div class="achievement-card reveal">
+                    <span class="achievement-icon">🏅</span>
+                    <span class="timeline-date">2025 – 2026</span>
+                    <h3>Camp Everyone's Companion</h3>
+                    <p>Recognition associated with Camp Everyone's Companion.</p>
+                </div>
+
+                <div class="achievement-card reveal">
+                    <span class="achievement-icon">🎓</span>
+                    <span class="timeline-date">2024 – 2025</span>
+                    <h3>With Honors</h3>
+                    <p>Compostela National High School.</p>
+                </div>
+
+                <div class="achievement-card reveal">
+                    <span class="achievement-icon">💃</span>
+                    <span class="timeline-date">2025 – 2026</span>
+                    <h3>TGO Performing Arts</h3>
+                    <p>Certificate for active participation and outstanding performance in a dance presentation.</p>
+                </div>
+            </div>
+
+            <div class="certificate-box reveal">
+                <div>
+                    <span class="eyebrow">CERTIFICATE COLLECTION</span>
+                    <h3>My Certificates</h3>
+                    <p>Recognition of my participation and accomplishments.</p>
+                </div>
+                <div class="certificate-image">
+                    <img src="certificate1.jpg" alt="TGO Performing Arts certificate"
+                         onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                    <div class="image-placeholder small-placeholder">CERTIFICATE IMAGE</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ORGANIZATIONS -->
+    <section class="section organization-section" id="organizations">
+        <div class="container">
+            <div class="section-heading reveal">
+                <span class="eyebrow">BEYOND THE CLASSROOM</span>
+                <h2>Organization & <span>Leadership.</span></h2>
+                <p>Learning responsibility through teamwork and service.</p>
+            </div>
+
+            <div class="organization-card reveal">
+                <div class="org-symbol">✦</div>
+                <div>
+                    <span class="timeline-date">2026 – 2027</span>
+                    <h3>Jr. MRSP</h3>
+                    <h4>Assistant Secretary</h4>
+                    <p>
+                        Assisting the Secretary in taking attendance, recording meeting
+                        minutes, organizing documents, and coordinating organization activities.
+                    </p>
+                </div>
+            </div>
+
+            <div class="experience-note reveal">
+                <h3>Other Experiences</h3>
+                <p>Active performer in TGO Performing Arts, participating in school camps,
+                    seminars, and cultural activities.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section class="section projects-section" id="projects">
+        <div class="container">
+            <div class="section-heading reveal">
+                <span class="eyebrow">LEARNING THROUGH EXPERIENCE</span>
+                <h2>My <span>Projects.</span></h2>
+                <p>Putting classroom knowledge into practical activities.</p>
+            </div>
+
+            <div class="project-grid">
+                <article class="project-card reveal">
+                    <div class="project-image">
+                        <img src="project1.jpg" alt="Industrial Pneumatics Project"
+                             onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                        <div class="image-placeholder">PROJECT IMAGE 01</div>
+                        <span class="project-number">01</span>
+                    </div>
+                    <div class="project-info">
+                        <span class="project-category">INDUSTRIAL PNEUMATICS</span>
+                        <h3>Industrial Pneumatics Project</h3>
+                        <p>
+                            A working model using pneumatic components for the Industrial
+                            Pneumatics subject. This project provided practical experience
+                            in understanding pneumatic systems.
+                        </p>
+                        <div class="project-meta">
+                            <span>👑 Team Leader</span>
+                            <span>2026 – 2027</span>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="project-card reveal">
+                    <div class="project-image">
+                        <img src="project2.jpg" alt="Motor Control and Installation Project"
+                             onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                        <div class="image-placeholder">PROJECT IMAGE 02</div>
+                        <span class="project-number">02</span>
+                    </div>
+                    <div class="project-info">
+                        <span class="project-category">MX TECH 213</span>
+                        <h3>Motor Control & Installation</h3>
+                        <p>
+                            A hands-on project involving motor installation, wiring,
+                            and control. It helped develop practical knowledge of
+                            motor control systems.
+                        </p>
+                        <div class="project-meta">
+                            <span>🤝 Team Member</span>
+                            <span>2026 – 2027</span>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- GALLERY -->
+    <section class="section gallery-section" id="gallery">
+        <div class="container">
+            <div class="section-heading reveal">
+                <span class="eyebrow">CAPTURING MEMORIES</span>
+                <h2>My Photo <span>Gallery.</span></h2>
+                <p>A collection of moments, activities, and experiences.</p>
+            </div>
+
+            <div class="gallery-grid">
+                <button class="gallery-item reveal" data-full="images/gallery1.jpg" aria-label="Open gallery photo 1">
+                    <img src="gallery1.jpg" alt="CJ gallery photo 1">
+                    <span>01 / MEMORIES</span>
+                </button>
+                <button class="gallery-item reveal" data-full="images/gallery2.jpg" aria-label="Open gallery photo 2">
+                    <img src="gallery2.jpg" alt="CJ gallery photo 2">
+                    <span>02 / EXPERIENCES</span>
+                </button>
+                <button class="gallery-item reveal" data-full="images/gallery3.jpg" aria-label="Open gallery photo 3">
+                    <img src="gallery3.jpg" alt="CJ gallery photo 3">
+                    <span>03 / MOMENTS</span>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- GALLERY LIGHTBOX -->
+    <div class="lightbox" id="lightbox" aria-hidden="true">
+        <button class="lightbox-close" id="lightbox-close" aria-label="Close image">×</button>
+        <img id="lightbox-image" src="" alt="Expanded gallery image">
+    </div>
+
+    <!-- CONTACT -->
+    <section class="section contact-section" id="contact">
+        <div class="container">
+            <div class="section-heading reveal">
+                <span class="eyebrow">LET'S CONNECT</span>
+                <h2>Get in <span>Touch.</span></h2>
+                <p>Have something to share? I'd be happy to connect with you!</p>
+            </div>
+
+            <div class="contact-grid">
+                <div class="contact-info reveal">
+                    <h3>Let's start a conversation.</h3>
+                    <p>Feel free to reach out through my email or social media.</p>
+
+                    <a href="mailto:juntillaclifford0@gmail.com" class="contact-item">
+                        <span>✉</span>
+                        <div><small>EMAIL</small><strong>juntillaclifford0@gmail.com</strong></div>
+                    </a>
+
+                    <a href="https://www.facebook.com/clifford.juntilla.737"
+                       target="_blank" rel="noopener noreferrer" class="contact-item">
+                        <span>f</span>
+                        <div><small>FACEBOOK</small><strong>Clifford Juntilla</strong></div>
+                    </a>
+
+                    <div class="social-links">
+                        <a href="https://www.facebook.com/clifford.juntilla.737"
+                           target="_blank" rel="noopener noreferrer">Facebook ↗</a>
+                        <a href="mailto:juntillaclifford0@gmail.com">Email ↗</a>
+                    </div>
+                </div>
+
+                <form class="contact-form reveal" id="contact-form">
+                    <h3>Send a Message</h3>
+                    <label for="sender-name">Your Name</label>
+                    <input type="text" id="sender-name" placeholder="Enter your name" required>
+
+                    <label for="sender-email">Your Email</label>
+                    <input type="email" id="sender-email" placeholder="Enter your email" required>
+
+                    <label for="sender-message">Your Message</label>
+                    <textarea id="sender-message" rows="5" placeholder="Write your message..." required></textarea>
+
+                    <button type="submit" class="btn btn-primary">Prepare Email ↗</button>
+                    <p class="form-note">This form opens your email application to send the message.</p>
+                </form>
+            </div>
+        </div>
+    </section>
+
+</main>
+
+<!-- FOOTER -->
+<footer class="footer">
+    <div class="container footer-content">
+        <a href="#home" class="logo">CJ<span>.</span></a>
+        <p>Designed with creativity and purpose.</p>
+        <p class="copyright">© <span id="year"></span> Clifford R. Juntilla. All Rights Reserved.</p>
+    </div>
+</footer>
+
+<!-- BACK TO TOP -->
+<button id="back-to-top" aria-label="Back to top">↑</button>
+
+<script src="script.js"></script>
+</body>
+</html>
